@@ -5,7 +5,7 @@
 <Seo title="About" />
 
 <main id="main" class="page-prose">
-    <div class="page-content">
+    <div class="page-content">   
         <header>
             <h1>My Friends!</h1>
                 <p>Here's all of my friends' blogs</p>
@@ -15,6 +15,8 @@
                     <li>Mia Rolfe - <a href="https://miarolfe.com">miarolfe.com</a></li>
                     <p>Mia is a software engineer who writes about her experiences from learning and developing her skills</p>
                 </ul>
+            <h1>AI Usage</h1>
+                <p>No AI tools have ever been used in writing any of my articles.</p>
         </header>
     </div>
 </main>
