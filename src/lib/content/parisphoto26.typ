@@ -21,6 +21,11 @@ With 246 exhibitors the fair is an absolute monster to try tackle in one day but
 - Abi
 - Jack
 
+*Cameras I took:*
+- Olympus OM-10 (Ilford SFX 200)
+- Some plastic Holga thing that seb got me (Ilford HP5+ 400)
+
+I haven't had time to develop any of the film yet (final year sucks) so those pictures will have to be posted another time.
 
 = Day 1
 
